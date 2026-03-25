@@ -1,0 +1,194 @@
+{% extends 'base.html' %}
+{% block title %}Blog — Boaz Participações{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg">
+    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1600&q=80&auto=format&fit=crop" alt="Blog"/>
+    <div class="page-hero-bg-overlay"></div>
+  </div>
+  <div class="container-boaz page-hero-content">
+    <div class="breadcrumb">
+      <a href="{{ url_for('index') }}">Início</a>
+      <i class="material-icons">chevron_right</i>
+      <span>Blog</span>
+    </div>
+    <h1>Blog & Insights</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+  </div>
+</section>
+
+<!-- FEATURED POST -->
+<section class="section-sm">
+  <div class="container-boaz">
+    <div class="reveal">
+      <div style="display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; background:var(--gray-1); border-radius:16px; overflow:hidden; border:1px solid var(--gray-2);">
+        <div style="height:420px; overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=900&q=80&auto=format&fit=crop" alt="Destaque" style="width:100%; height:100%; object-fit:cover;"/>
+        </div>
+        <div style="padding:48px 48px 48px 0;">
+          <div class="blog-meta" style="margin-bottom:16px;">
+            <span class="blog-cat">Em destaque</span>
+            <span class="blog-date">20 Jun 2025</span>
+          </div>
+          <h2 style="font-size:1.8rem; margin-bottom:16px; line-height:1.2;">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod</h2>
+          <p style="margin-bottom:28px; font-size:0.95rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor.</p>
+          <a href="#" class="btn-boaz btn-boaz-dark">Ler artigo completo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER TABS -->
+<div class="container-boaz" style="padding-top:0; padding-bottom:32px;">
+  <div style="display:flex; gap:8px; flex-wrap:wrap;" class="reveal">
+    <button onclick="filterPosts(this, 'all')" class="filter-btn active-filter" style="padding:8px 20px; border:1px solid var(--gray-2); border-radius:40px; background:var(--navy); color:var(--white); font-family:var(--font-body); font-size:0.82rem; font-weight:600; cursor:pointer; transition:all 0.25s;">Todos</button>
+    <button onclick="filterPosts(this, 'fintech')" class="filter-btn" style="padding:8px 20px; border:1px solid var(--gray-2); border-radius:40px; background:transparent; color:var(--gray-4); font-family:var(--font-body); font-size:0.82rem; font-weight:600; cursor:pointer; transition:all 0.25s;">Fintech</button>
+    <button onclick="filterPosts(this, 'educacao')" class="filter-btn" style="padding:8px 20px; border:1px solid var(--gray-2); border-radius:40px; background:transparent; color:var(--gray-4); font-family:var(--font-body); font-size:0.82rem; font-weight:600; cursor:pointer; transition:all 0.25s;">Educação</button>
+    <button onclick="filterPosts(this, 'tecnologia')" class="filter-btn" style="padding:8px 20px; border:1px solid var(--gray-2); border-radius:40px; background:transparent; color:var(--gray-4); font-family:var(--font-body); font-size:0.82rem; font-weight:600; cursor:pointer; transition:all 0.25s;">Tecnologia</button>
+    <button onclick="filterPosts(this, 'mercado')" class="filter-btn" style="padding:8px 20px; border:1px solid var(--gray-2); border-radius:40px; background:transparent; color:var(--gray-4); font-family:var(--font-body); font-size:0.82rem; font-weight:600; cursor:pointer; transition:all 0.25s;">Mercado</button>
+  </div>
+</div>
+
+<!-- BLOG GRID -->
+<section style="padding-bottom:100px;">
+  <div class="container-boaz">
+    <div class="blog-grid" id="blogGrid">
+
+      <div class="blog-card reveal reveal-delay-1" data-cat="fintech">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700&q=80&auto=format&fit=crop" alt="Fintech"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Fintech</span><span class="blog-date">12 Jun 2025</span></div>
+          <h4>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud exercitation.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-2" data-cat="educacao">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700&q=80&auto=format&fit=crop" alt="Educação"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Educação</span><span class="blog-date">5 Jun 2025</span></div>
+          <h4>Ut enim ad minim veniam quis nostrud exercitation ullamco laboris</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-3" data-cat="tecnologia">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&q=80&auto=format&fit=crop" alt="Tecnologia"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Tecnologia</span><span class="blog-date">28 Mai 2025</span></div>
+          <h4>Duis aute irure dolor in reprehenderit voluptate velit esse cillum dolore</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nemo enim ipsam voluptatem quia voluptas.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-1" data-cat="mercado">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80&auto=format&fit=crop" alt="Mercado"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Mercado</span><span class="blog-date">20 Mai 2025</span></div>
+          <h4>Excepteur sint occaecat cupidatat non proident sunt in culpa qui</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. At vero eos et accusamus et iusto odio dignissimos.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-2" data-cat="fintech">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=700&q=80&auto=format&fit=crop" alt="Fintech"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Fintech</span><span class="blog-date">10 Mai 2025</span></div>
+          <h4>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis autem vel eum iure reprehenderit.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-3" data-cat="educacao">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&q=80&auto=format&fit=crop" alt="Educação"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span class="blog-cat">Educação</span><span class="blog-date">2 Mai 2025</span></div>
+          <h4>At vero eos et accusamus et iusto odio dignissimos ducimus qui</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam libero tempore cum soluta nobis est eligendi.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar"><img src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=100&q=80" alt=""/></div>
+              Redação Boaz
+            </div>
+            <a href="#" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+function filterPosts(btn, cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => {
+    b.style.background = 'transparent';
+    b.style.color = 'var(--gray-4)';
+    b.style.borderColor = 'var(--gray-2)';
+  });
+  btn.style.background = 'var(--navy)';
+  btn.style.color = 'var(--white)';
+  btn.style.borderColor = 'var(--navy)';
+
+  document.querySelectorAll('#blogGrid .blog-card').forEach(card => {
+    if (cat === 'all' || card.dataset.cat === cat) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+
+{% endblock %}

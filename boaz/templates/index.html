@@ -1,0 +1,271 @@
+{% extends 'base.html' %}
+{% block title %}Boaz Participações — Ecossistema de Inovação{% endblock %}
+
+{% block content %}
+
+<!-- ===================== HERO ===================== -->
+<section class="hero-home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1800&q=80&auto=format&fit=crop" alt="Cidade moderna ao entardecer" loading="eager"/>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Boaz Participações</div>
+    <h1>Capital, <em>tecnologia</em><br/>e propósito.</h1>
+    <p class="hero-sub">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+    </p>
+    <div class="hero-actions">
+      <a href="{{ url_for('servicos') }}" class="btn-boaz btn-boaz-primary">
+        <i class="material-icons" style="font-size:1rem">apps</i>
+        Nosso Ecossistema
+      </a>
+      <a href="{{ url_for('sobre') }}" class="btn-boaz btn-boaz-ghost">
+        Conheça a holding
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>scroll</span>
+    <i class="material-icons">keyboard_arrow_down</i>
+  </div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section class="stats-strip">
+  <div class="container-boaz">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-num" data-count="3" data-suffix="+">&mdash;</div>
+        <div class="stat-label">Empresas no ecossistema</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-num" data-count="12" data-suffix="K+">—</div>
+        <div class="stat-label">Clientes atendidos</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-num" data-count="98" data-suffix="%">—</div>
+        <div class="stat-label">Satisfação dos parceiros</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-num" data-count="2020" data-prefix="">—</div>
+        <div class="stat-label">Fundada em</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPANIES ===================== -->
+<section class="section">
+  <div class="container-boaz">
+    <div class="text-center reveal">
+      <div class="section-label">Ecossistema Boaz</div>
+      <h2 class="section-title">Três pilares.<br/>Um propósito.</h2>
+      <p class="section-sub">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+
+    <div class="companies-grid">
+      <!-- Financeiro -->
+      <div class="company-card reveal reveal-delay-1">
+        <div class="company-card-img">
+          <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&q=80&auto=format&fit=crop" alt="Serviços Financeiros"/>
+        </div>
+        <div class="company-card-body">
+          <span class="company-tag">Financeiro</span>
+          <h3>Boaz Serviços Financeiros</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+          <a href="{{ url_for('servicos') }}" class="card-link">
+            Saiba mais <i class="material-icons">arrow_forward</i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Educação -->
+      <div class="company-card reveal reveal-delay-2">
+        <div class="company-card-img">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80&auto=format&fit=crop" alt="Educação"/>
+        </div>
+        <div class="company-card-body">
+          <span class="company-tag">Educação</span>
+          <h3>Boaz Educação</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+          <a href="{{ url_for('servicos') }}" class="card-link">
+            Saiba mais <i class="material-icons">arrow_forward</i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Tecnologia -->
+      <div class="company-card reveal reveal-delay-3">
+        <div class="company-card-img">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80&auto=format&fit=crop" alt="Tecnologia"/>
+        </div>
+        <div class="company-card-body">
+          <span class="company-tag">Tecnologia</span>
+          <h3>Boaz Tecnologia</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</p>
+          <a href="{{ url_for('servicos') }}" class="card-link">
+            Saiba mais <i class="material-icons">arrow_forward</i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT SPLIT ===================== -->
+<section class="section" style="background: var(--gray-1);">
+  <div class="container-boaz">
+    <div class="split-section">
+      <div class="split-img reveal">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80&auto=format&fit=crop" alt="Liderança Boaz"/>
+        <div class="split-img-badge">
+          <strong>+5 anos</strong>
+          <span>construindo o futuro</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="section-label">Nossa missão</div>
+        <h2 class="section-title">Uma holding construída para durar.</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+        <ul class="pillars-list">
+          <li>
+            <i class="material-icons">verified</i>
+            <div class="pillar-text">
+              <strong>Governança sólida</strong>
+              <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span>
+            </div>
+          </li>
+          <li>
+            <i class="material-icons">hub</i>
+            <div class="pillar-text">
+              <strong>Ecossistema integrado</strong>
+              <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span>
+            </div>
+          </li>
+          <li>
+            <i class="material-icons">trending_up</i>
+            <div class="pillar-text">
+              <strong>Crescimento sustentável</strong>
+              <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.</span>
+            </div>
+          </li>
+        </ul>
+        <div style="margin-top:36px;">
+          <a href="{{ url_for('sobre') }}" class="btn-boaz btn-boaz-dark">Nossa história</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BLOG PREVIEW ===================== -->
+<section class="section">
+  <div class="container-boaz">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between; margin-bottom:48px;" class="reveal">
+      <div>
+        <div class="section-label">Blog & Insights</div>
+        <h2 class="section-title" style="margin-bottom:0">Últimas publicações</h2>
+      </div>
+      <a href="{{ url_for('blog') }}" class="card-link">
+        Ver todos <i class="material-icons">arrow_forward</i>
+      </a>
+    </div>
+
+    <div class="blog-grid">
+      <div class="blog-card reveal reveal-delay-1">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=700&q=80&auto=format&fit=crop" alt="Fintech"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta">
+            <span class="blog-cat">Fintech</span>
+            <span class="blog-date">12 Jun 2025</span>
+          </div>
+          <h4>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam quis nostrud exercitation.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Autor"/>
+              </div>
+              Redação Boaz
+            </div>
+            <a href="{{ url_for('blog') }}" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-2">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700&q=80&auto=format&fit=crop" alt="Educação"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta">
+            <span class="blog-cat">Educação</span>
+            <span class="blog-date">5 Jun 2025</span>
+          </div>
+          <h4>Ut enim ad minim veniam quis nostrud exercitation ullamco laboris</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" alt="Autor"/>
+              </div>
+              Redação Boaz
+            </div>
+            <a href="{{ url_for('blog') }}" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal reveal-delay-3">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&q=80&auto=format&fit=crop" alt="Tecnologia"/>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta">
+            <span class="blog-cat">Tecnologia</span>
+            <span class="blog-date">28 Mai 2025</span>
+          </div>
+          <h4>Duis aute irure dolor in reprehenderit voluptate velit esse cillum</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nemo enim ipsam voluptatem quia voluptas sit aspernatur.</p>
+          <div class="blog-card-footer">
+            <div class="blog-author">
+              <div class="blog-author-avatar">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Autor"/>
+              </div>
+              Redação Boaz
+            </div>
+            <a href="{{ url_for('blog') }}" class="blog-read-link">Ler mais <i class="material-icons">east</i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA BAND ===================== -->
+<section class="cta-band">
+  <div class="container-boaz">
+    <div class="cta-inner">
+      <div class="cta-text reveal">
+        <div class="section-label">Faça parte</div>
+        <h2>Pronto para construir<br/>o futuro conosco?</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+      </div>
+      <div class="reveal reveal-delay-2" style="flex-shrink:0;">
+        <a href="{{ url_for('contato') }}" class="btn-boaz btn-boaz-primary" style="font-size:1rem; padding: 18px 40px;">
+          Fale conosco
+          <i class="material-icons" style="font-size:1.1rem; margin-left:8px;">arrow_forward</i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
